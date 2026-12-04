@@ -66,8 +66,8 @@ I'm a Software Engineering student at Ontario Tech University building toward a 
 
 <div align="center">
 
-![Horace's GitHub Stats](https://github-readme-stats.vercel.app/api?username=H0RAC3Z&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=H0RAC3Z&layout=compact&theme=tokyonight&hide_border=true)
+![Horace's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=H0RAC3Z&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=H0RAC3Z&theme=tokyonight)
 
 </div>
 

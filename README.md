@@ -59,7 +59,7 @@ I'm a Software Engineering student at Ontario Tech University building toward a 
 
 - 🏙️ [**Kuksa-Ditto Data Pipeline**](https://github.com/H0RAC3Z/Kuksa-Ditto-publisher-subsciber-capstone) — Publisher-subscriber pipeline connecting Eclipse Kuksa, Zenoh, Ditto, and a Flask monitoring service
 - ☕ [**Beans Coffee Ordering Assistant**](https://github.com/H0RAC3Z/beans-coffee-assistant) — Django, SQLite, Groq API, JavaScript, and Web Speech voice/text coffee ordering assistant
-- 💡 [**Lights Out**](https://github.com/H0RAC3Z/IeC2026LightsOut) — Django puzzle game with AJAX updates, timers, hints, and the chasing-lights algorithm
+- 🏆 [**Lights Out**](https://github.com/H0RAC3Z/IeC2026LightsOut) — **1st place in the IEC Programming Section**. Django puzzle game with AJAX updates, timers, hints, and the chasing-lights algorithm
 - 🎮 [**Discord Free Game Pinger**](https://github.com/H0RAC3Z/discord-free-game-pinger) — Discord.py bot that notifies a server when free Steam and Epic Games titles are available
 - 🤖 [**Nuclear Plant AI Monitoring**](https://github.com/H0RAC3Z/AI-analysis-for-PWR-operators) — Machine-learning proof of concept and FastAPI service for operator monitoring
 - ♟️ [**Minimax Tic-Tac-Toe**](https://github.com/H0RAC3Z/prj-minimax-tictactoe) — Java implementation of minimax with optimal game-state evaluation
